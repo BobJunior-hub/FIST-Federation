@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Federation for International Students & Talents</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"Playfair Display"', '"Times New Roman"', 'Times', 'serif'],
+              sans: ['"Inter"', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              cream: {
+                50: '#FDFBF7',
+                100: '#F8F5E9',
+                200: '#EEE6CC',
+              },
+              gold: {
+                300: '#EBCB76',
+                400: '#E1B955',
+                500: '#D4AF37', // Metallic Gold from Logo
+                600: '#B59224',
+              },
+              primary: {
+                50: '#F0F4F9',
+                100: '#D9E2EF',
+                200: '#BCCDE3',
+                300: '#9FB6D6',
+                400: '#7692BC',
+                500: '#4B6B99',
+                600: '#2E4A75',
+                700: '#1B3358',
+                800: '#0F2342', // Logo Navy
+                900: '#061124',
+              }
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6"
+  }
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+  <body class="bg-cream-50 dark:bg-primary-900 text-primary-900 dark:text-cream-50 font-sans antialiased transition-colors duration-200">
+    <div id="root"></div>
+  </body>
+</html>
